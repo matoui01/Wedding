@@ -47,7 +47,8 @@ The `https://matoui01.github.io/Wedding/` address redirects to it.
 
 > The domain is registered for one year and expires **5 Sept 2027**. Before it
 > lapses, remove the custom domain in **Settings → Pages** and delete
-> `site/CNAME` — otherwise both addresses break. The site then serves from
+> `site/CNAME` — otherwise both addresses break. Point `og:image` in
+> `site/index.html` at the github.io address too. The site then serves from
 > `https://matoui01.github.io/Wedding/` indefinitely.
 
 ## Languages
