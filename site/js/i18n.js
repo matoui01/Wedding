@@ -35,7 +35,7 @@ const I18N = {
     "travel.air.h":"In aereo","travel.air.b":"Firenze (FLR) ~30 min · Pisa (PSA) ~1h20 · Bologna (BLQ) ~1h30.",
     "travel.train.h":"In treno","travel.train.b":"Firenze Santa Maria Novella (alta velocità da Roma, Milano, ecc.).",
     "travel.car.h":"Transfer","travel.car.b":"Auto o taxi dal centro, ~25–30 min.<strong class='card__note'>La navetta da e per il centro di Firenze è ancora da confermare: se vi interessa un posto, ditecelo quando confermate la presenza, e vi daremo i dettagli appena sapremo quanti siete.</strong>",
-    "travel.stay.h":"Dove dormire","travel.stay.b":"<em>[DA AGGIUNGERE: 3–5 hotel — qualcuno in centro a Firenze, qualcuno vicino a Impruneta.]</em>",
+    "travel.stay.h":"Dove dormire","travel.stay.b":"Noi alloggeremo a <strong>Palazzo Ridolfi – Residenza d'Epoca</strong>, in Via Maggio 13, nell'Oltrarno.<a class='card__link' href='https://www.google.com/maps/search/?api=1&amp;query=Palazzo+Ridolfi+Residenza+d%27Epoca%2C+Via+Maggio+13%2C+50125+Firenze' target='_blank' rel='noopener'>Apri in Google Maps</a>",
 
     "flo.over":"Firenze","flo.title":"Cosa fare a Firenze",
     "flo.body":"Fatene un weekend. Salite sulla cupola del Duomo, perdetevi agli Uffizi, attraversate il Ponte Vecchio al tramonto e cercate il gelato migliore in Oltrarno. Le colline del Chianti e le loro vigne sono a pochi minuti a sud — e ne vale la pena.",
@@ -89,7 +89,7 @@ const I18N = {
     "travel.air.h":"En avion","travel.air.b":"Florence (FLR) ~30 min · Pise (PSA) ~1h20 · Bologne (BLQ) ~1h30.",
     "travel.train.h":"En train","travel.train.b":"Florence Santa Maria Novella (grande vitesse depuis Rome, Milan, etc.).",
     "travel.car.h":"Transfert","travel.car.b":"Voiture ou taxi depuis le centre, ~25–30 min.<strong class='card__note'>La navette depuis et vers le centre de Florence reste à confirmer : si vous souhaitez une place, dites-le-nous en confirmant votre présence, et nous vous communiquerons les détails dès que nous saurons combien vous êtes.</strong>",
-    "travel.stay.h":"Où dormir","travel.stay.b":"<em>[À AJOUTER : 3–5 hôtels — quelques-uns dans Florence, quelques-uns près d'Impruneta.]</em>",
+    "travel.stay.h":"Où dormir","travel.stay.b":"Nous logerons au <strong>Palazzo Ridolfi – Residenza d'Epoca</strong>, Via Maggio 13, dans l'Oltrarno.<a class='card__link' href='https://www.google.com/maps/search/?api=1&amp;query=Palazzo+Ridolfi+Residenza+d%27Epoca%2C+Via+Maggio+13%2C+50125+Firenze' target='_blank' rel='noopener'>Ouvrir dans Google Maps</a>",
 
     "flo.over":"Florence","flo.title":"Que faire à Florence",
     "flo.body":"Faites-en un week-end. Montez à la coupole du Duomo, flânez aux Offices, traversez le Ponte Vecchio au coucher du soleil et trouvez la meilleure glace de l'Oltrarno. Les collines du Chianti et leurs vignobles sont à quelques minutes au sud — et ça vaut le détour.",
@@ -143,7 +143,7 @@ const I18N = {
     "travel.air.h":"By air","travel.air.b":"Florence (FLR) ~30 min · Pisa (PSA) ~1h20 · Bologna (BLQ) ~1h30.",
     "travel.train.h":"By train","travel.train.b":"Florence Santa Maria Novella (high-speed from Rome, Milan, etc.).",
     "travel.car.h":"Getting to the villa","travel.car.b":"Car or taxi from the centre, ~25–30 min.<strong class='card__note'>A shuttle to and from central Florence is still to be confirmed: tell us in your RSVP if you would like a seat, and we will share the details once we know how many of you do.</strong>",
-    "travel.stay.h":"Where to stay","travel.stay.b":"<em>[TO ADD: 3–5 hotels — a few in central Florence, a few near Impruneta.]</em>",
+    "travel.stay.h":"Where to stay","travel.stay.b":"We'll be staying at <strong>Palazzo Ridolfi – Residenza d'Epoca</strong>, Via Maggio 13, in the Oltrarno.<a class='card__link' href='https://www.google.com/maps/search/?api=1&amp;query=Palazzo+Ridolfi+Residenza+d%27Epoca%2C+Via+Maggio+13%2C+50125+Firenze' target='_blank' rel='noopener'>Open in Google Maps</a>",
 
     "flo.over":"Florence","flo.title":"Things to do in Florence",
     "flo.body":"Make a weekend of it. Climb the Duomo, wander the Uffizi, cross the Ponte Vecchio at golden hour and hunt down the best gelato in the Oltrarno. The Chianti hills and their vineyards are a short drive south — and worth it.",

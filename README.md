@@ -63,7 +63,8 @@ All copy lives in `js/i18n.js`.
 2. **Programme times** — confirm the timeline (currently placeholders).
 3. **Exact venue address** — street + postcode for Impruneta (FI).
 4. **Shuttle/transfer** — is transport provided? (updates `travel.car.b`).
-5. **Hotels** — 3–5 options (Florence centre + near Impruneta).
+5. ~~**Hotels**~~ — done: the card only says where the couple are staying
+   (`travel.stay.b`); guests stay wherever they like, so no list and no advice.
 6. **RSVP deadline** date (`rsvp.by`).
 7. **Contact email** (footer + RSVP fallback).
 8. **Guest list** — fill the `Email` column on the Guests tab (see

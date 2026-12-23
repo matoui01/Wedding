@@ -228,6 +228,7 @@ h1,h2,h3{ font-weight:500; margin:0; }
    only part of that card asking the reader to do something, and read as the
    tail of the taxi sentence it disappears. */
 .card__note{ display:block; margin-top:.9rem; font-weight:600; }
+.card__link{ display:table; margin-top:.9rem; text-decoration:underline; text-underline-offset:.2em; }
 
 /* ---- RSVP ---------------------------------------------------------------- */
 .rsvp__embed{ max-width:720px; margin:2.2rem auto 0; }
